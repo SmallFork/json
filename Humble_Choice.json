@@ -1,10 +1,10 @@
 {
-  "source": "Humble Choice #1 (2019-12) ~ #82 (2026-09)",
+  "source": "Humble Choice #1 (2019-12) ~ #85 (2026-12)",
   "data_from": "github.com/tomnatt/humble-choice (output/json/humble-choice-all.json)",
   "missing_appid_resolved_by": "Steam 社区 hub 标题 / appdetails 校验；下架游戏 appid 来自 SteamDB、PCGamingWiki、topremoved.ru",
-  "generated_at": "2026-10-06",
-  "total_months": 83,
-  "total_games": 793,
+  "generated_at": "2026-12-11",
+  "total_months": 85,
+  "total_games": 810,
   "months": [
     { "choice": 1, "month": "December", "year": 2019, "games": [
       { "name": "Aegis Defenders", "appid": 371140, "date": "2018年2月8日", "publisher": "Balor Games" },
@@ -964,6 +964,27 @@
       { "name": "Dungeons & Degenerate Gamblers", "appid": 2400510, "date": "2024年8月8日", "publisher": "Yogscast Games" },
       { "name": "Asgard's Fall — Viking Survivors", "appid": 2780710, "date": "2026年9月9日", "publisher": "Assemble Entertainment" },
       { "name": "Toy Shire", "appid": 2361460, "date": "2026年10月6日", "publisher": "Catoptric Games" }
+    ] },
+    { "choice": 84, "month": "November", "year": 2026, "games": [
+      { "name": "Mafia: The Old Country", "appid": 1941540, "date": "2025年8月8日", "publisher": "2K" },
+      { "name": "The Outer Worlds 2", "appid": 1449110, "date": "2025年10月30日", "publisher": "Xbox Game Studios" },
+      { "name": "SHINOBI: Art of Vengeance", "appid": 2361770, "date": "2025年8月29日", "publisher": "世嘉 (SEGA)" },
+      { "name": "Yakuza 6: The Song of Life", "appid": 1388590, "date": "2021年3月25日", "publisher": "世嘉 (SEGA)" },
+      { "name": "Crisol: Theater of Idols", "appid": 1790930, "date": "2026年2月10日", "publisher": "Blumhouse Games" },
+      { "name": "Space Haven", "appid": 979110, "date": "2026年5月13日", "publisher": "Bugbyte Ltd." },
+      { "name": "DYSMANTLE", "appid": 846770, "date": "2021年11月16日", "publisher": "10tons Ltd" },
+      { "name": "Squeakross: Home Squeak Home", "appid": 2871440, "date": "2025年6月8日", "publisher": "Alblune" }
+    ] },
+    { "choice": 85, "month": "December", "year": 2026, "games": [
+      { "name": "DOOM: The Dark Ages", "appid": 3017860, "date": "2025年5月14日", "publisher": "贝塞斯达 (Bethesda Softworks)" },
+      { "name": "Echo Point Nova", "appid": 1836730, "date": "2024年9月24日", "publisher": "Greylock Studio" },
+      { "name": "Neva", "appid": 2420660, "date": "2024年10月15日", "publisher": "Devolver Digital" },
+      { "name": "Star Trucker", "appid": 2380050, "date": "2024年9月3日", "publisher": "Raw Fury" },
+      { "name": "Die in the Dungeon", "appid": 2026820, "date": "2026年5月1日", "publisher": "HypeTrain Digital / Sidekick Publishing" },
+      { "name": "Enigma of Fear", "appid": 1507580, "date": "2024年11月28日", "publisher": "Dumativa / CriticalLeap" },
+      { "name": "Cuisineer", "appid": 1963570, "date": "2023年11月9日", "publisher": "Marvelous Europe / XSEED Games" },
+      { "name": "Turnip Boy Robs a Bank", "appid": 2097230, "date": "2024年1月18日", "publisher": "Graffiti Games" },
+      { "name": "Dwarves: Glory, Death and Loot", "appid": 2205850, "date": "2026年1月22日", "publisher": "Sidekick Publishing / Gamersky Games" }
     ] }
   ]
 }
