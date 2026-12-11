@@ -1,5 +1,5 @@
 {
-  "_meta": { "description": "The Game Awards 主要奖项获奖列表（2014-2026）：每行一个奖项，类别顺序延续上一年、当年新增类别排最后；appid 数字=Steam游戏、字符串=非Steam平台独占（附 url=对应商店海报/官方图直链，Meta 图存于仓库 TGA_covers/，无官方图时为内置 SVG data URI）；name 为中文译名；2014 起含 nominees（该奖项当年其余提名游戏，按 Wikipedia 各届页面）", "updated": "2026-12-11", "source": "Wikipedia TGA 2014-2025 各届获奖记录（子代理交叉验证）", "categories": { "goty": "年度游戏", "direction": "最佳游戏指导", "narrative": "最佳叙事", "art": "最佳美术指导", "score": "最佳配乐", "audio": "最佳音效设计", "performance": "最佳表演", "impact": "最具影响游戏", "ongoing": "最佳持续运营", "indie": "最佳独立游戏", "debut": "最佳处女作独立", "mobile": "最佳手机游戏", "vrar": "最佳VR/AR游戏", "action": "最佳动作游戏", "actionadv": "最佳动作冒险", "rpg": "最佳角色扮演", "fighting": "最佳格斗游戏", "family": "最佳家庭游戏", "simstrategy": "最佳模拟/策略", "sportsracing": "最佳体育/竞速", "multiplayer": "最佳多人游戏", "playervoice": "玩家之声", "accessibility": "无障碍设计创新", "community": "最佳社区支持", "adaptation": "最佳影视改编", "anticipated": "最受期待游戏", "usercreation": "最佳玩家创作" }, "total": 188, "exclusives": 52 },
+  "_meta": { "description": "The Game Awards 主要奖项获奖列表（2014-2026）：每行一个奖项，类别顺序延续上一年、当年新增类别排最后；appid 数字=Steam游戏、字符串=非Steam平台独占（附 url=对应商店海报/官方图直链，Meta 图存于仓库 TGA_covers/，无官方图时为内置 SVG data URI）；name 为中文译名；2014 起含 nominees（该奖项当年其余提名游戏，按 Wikipedia 各届页面）", "updated": "2026-12-11", "source": "Wikipedia TGA 2014-2025 各届获奖记录（子代理交叉验证）", "categories": { "goty": "年度游戏", "direction": "最佳游戏指导", "narrative": "最佳叙事", "art": "最佳美术指导", "score": "最佳配乐", "audio": "最佳音效设计", "performance": "最佳表演", "impact": "最具影响游戏", "ongoing": "最佳持续运营", "indie": "最佳独立游戏", "debut": "最佳处女作独立", "mobile": "最佳手机游戏", "vrar": "最佳VR/AR游戏", "action": "最佳动作游戏", "actionadv": "最佳动作冒险", "rpg": "最佳角色扮演", "fighting": "最佳格斗游戏", "family": "最佳家庭游戏", "simstrategy": "最佳模拟/策略", "sportsracing": "最佳体育/竞速", "multiplayer": "最佳多人游戏", "playervoice": "玩家之声", "accessibility": "无障碍设计创新", "community": "最佳社区支持", "adaptation": "最佳影视改编", "anticipated": "最受期待游戏", "usercreation": "最佳玩家创作" }, "total": 188, "exclusives": 51 },
   "years": [
     {
       "year": 2014,
@@ -1517,48 +1517,48 @@
     {
       "year": 2026,
       "games": [
-        { "awards": "goty", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "goty", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 3768760, "name": "007：初露锋芒" },
           { "appid": 3669870, "name": "控制：共振" },
           { "appid": 4115450, "name": "影之刃零" },
           { "appid": 3764200, "name": "生化危机：安魂曲" },
-          { "appid": "任天堂独占", "name": "塞尔达传说 时之笛 重制版" }
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940", "name": "塞尔达传说 时之笛 重制版" }
         ]},
-        { "awards": "direction", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "direction", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 3669870, "name": "控制：共振" },
           { "appid": 4115450, "name": "影之刃零" },
           { "appid": 3357650, "name": "识质存在" },
           { "appid": 3764200, "name": "生化危机：安魂曲" }
         ]},
-        { "awards": "narrative", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "narrative", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 3768760, "name": "007：初露锋芒" },
           { "appid": 3669870, "name": "控制：共振" },
           { "appid": 3764200, "name": "生化危机：安魂曲" },
           { "appid": 3751260, "name": "黎明行者之血" }
         ]},
-        { "awards": "art", "appid": "任天堂独占", "name": "塞尔达传说 时之笛 重制版", "nominees": [
+        { "awards": "art", "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940", "name": "塞尔达传说 时之笛 重制版", "nominees": [
           { "appid": 3669870, "name": "控制：共振" },
-          { "appid": "Steam 未收录", "name": "侠盗猎车手6" },
+          { "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6" },
           { "appid": 2416450, "name": "神探杰克鼠" },
           { "appid": 4115450, "name": "影之刃零" }
         ]},
-        { "awards": "score", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "score", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 2288340, "name": "皇牌空战8：希孚之翼" },
           { "appid": 2582320, "name": "混音青春" },
           { "appid": 4115450, "name": "影之刃零" },
-          { "appid": "任天堂独占", "name": "塞尔达传说 时之笛 重制版" }
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940", "name": "塞尔达传说 时之笛 重制版" }
         ]},
-        { "awards": "audio", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "audio", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 2288340, "name": "皇牌空战8：希孚之翼" },
           { "appid": 3669870, "name": "控制：共振" },
           { "appid": 3764200, "name": "生化危机：安魂曲" },
           { "appid": 4078430, "name": "星球大战：银河竞速" }
         ]},
-        { "awards": "performance", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "performance", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 3764200, "name": "生化危机：安魂曲" },
-          { "appid": "PlayStation 独占", "name": "漫威金刚狼" },
+          { "appid": "PlayStation 独占", "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2215/a69481c5fa50fe19f42896d84fb7cbf37ab8646801a93322.png", "name": "漫威金刚狼" },
           { "appid": 3768760, "name": "007：初露锋芒" },
-          { "appid": "PlayStation 独占", "name": "沙罗周期" }
+          { "appid": "PlayStation 独占", "url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1019/5a97834e3c2f91a19bf67bd57c9f53994e2747aabaf74567.png", "name": "沙罗周期" }
         ]},
         { "awards": "impact", "appid": 1478500, "name": "大步走", "nominees": [
           { "appid": 1588550, "name": "孤山独影" },
@@ -1567,11 +1567,11 @@
           { "appid": 3195580, "name": "莉莉的世界 XD" },
           { "appid": 2582320, "name": "混音青春" }
         ]},
-        { "awards": "accessibility", "appid": "PlayStation 独占", "name": "漫威金刚狼", "nominees": [
+        { "awards": "accessibility", "appid": "PlayStation 独占", "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2215/a69481c5fa50fe19f42896d84fb7cbf37ab8646801a93322.png", "name": "漫威金刚狼", "nominees": [
           { "appid": 3751950, "name": "刺客信条：黑旗 记忆重置" },
           { "appid": 2483190, "name": "极限竞速：地平线6" },
           { "appid": 3010850, "name": "战争机器：事变日" },
-          { "appid": "任天堂独占", "name": "节奏天国 奇迹之星" }
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000122818/1e2969e440a599334cc2d49ed2a21343074c901bbc3d056ed92771b7adb34ed1", "name": "节奏天国 奇迹之星" }
         ]},
         { "awards": "ongoing", "appid": 292030, "name": "巫师3：狂猎", "nominees": [
           { "appid": 1808500, "name": "ARC Raiders" },
@@ -1591,7 +1591,7 @@
           { "appid": 2524850, "name": "电车炫客" },
           { "appid": 686060, "name": "喵喵的结合" }
         ]},
-        { "awards": "debut", "appid": "任天堂独占", "name": "轨道双子星", "nominees": [
+        { "awards": "debut", "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000098973/a0cc8aa3b4bbca75e430d6ecfb55b35690e6bd331b0f835f97842def01561764", "name": "轨道双子星", "nominees": [
           { "appid": 4019220, "name": "针影裁梦" },
           { "appid": 2057760, "name": "奥秘消退" },
           { "appid": 1663850, "name": "Replaced" },
@@ -1599,9 +1599,9 @@
         ]},
         { "awards": "mobile", "appid": 3564740, "name": "燕云十六声", "nominees": [
           { "appid": 4732690, "name": "明日方舟：终末地" },
-          { "appid": "手机游戏", "name": "怪物猎人：旅人" },
+          { "appid": "手机游戏", "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/73/e0/0073e0c8-a9e4-1956-8966-f83a136ee71e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg", "name": "怪物猎人：旅人" },
           { "appid": 4508340, "name": "异环" },
-          { "appid": "手机游戏", "name": "宝可梦冠军" }
+          { "appid": "手机游戏", "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/f3/4f/d1f34fbe-da22-f704-e7fd-be7b5f6047e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg", "name": "宝可梦冠军" }
         ]},
         { "awards": "vrar", "appid": 2482940, "name": "小小梦魇VR：异境回响", "nominees": [
           { "appid": 2981220, "name": "前线" },
@@ -1613,34 +1613,34 @@
           { "appid": 2288340, "name": "皇牌空战8：希孚之翼" },
           { "appid": 3010850, "name": "战争机器：事变日" },
           { "appid": 2638890, "name": "鬼武者：剑之道" },
-          { "appid": "PlayStation 独占", "name": "沙罗周期" }
+          { "appid": "PlayStation 独占", "url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1019/5a97834e3c2f91a19bf67bd57c9f53994e2747aabaf74567.png", "name": "沙罗周期" }
         ]},
-        { "awards": "actionadv", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "actionadv", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 3768760, "name": "007：初露锋芒" },
           { "appid": 3669870, "name": "控制：共振" },
           { "appid": 3357650, "name": "识质存在" },
           { "appid": 3764200, "name": "生化危机：安魂曲" },
-          { "appid": "任天堂独占", "name": "塞尔达传说 时之笛 重制版" }
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940", "name": "塞尔达传说 时之笛 重制版" }
         ]},
         { "awards": "rpg", "appid": 3751260, "name": "黎明行者之血", "nominees": [
           { "appid": 3259780, "name": "最终幻想：共鸣" },
-          { "appid": "任天堂独占", "name": "火焰之纹章：万缕千丝" },
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000126929/1fb53e61dee987ed817afb1ba5380f730dc1eae2f194d7cba8ada00b530d1db6", "name": "火焰之纹章：万缕千丝" },
           { "appid": 2852190, "name": "怪物猎人物语3：命运双龙" },
           { "appid": 4225980, "name": "空之轨迹 the 2nd" }
         ]},
         { "awards": "fighting", "appid": 3787240, "name": "漫威斗魂", "nominees": [
-          { "appid": "Steam 未收录", "name": "2XKO" },
+          { "appid": "Steam 未收录", "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0d8da14d9cc0c69376e8fb42cc6344276bf937ad-1200x600.jpg", "name": "2XKO" },
           { "appid": 2424420, "name": "降世神通传奇" },
           { "appid": 2353060, "name": "无敌少侠VS" },
           { "appid": 2362050, "name": "我的英雄学院 无尽正义" }
         ]},
-        { "awards": "family", "appid": "任天堂独占", "name": "宝可梦 Pokopia", "nominees": [
+        { "awards": "family", "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000107421/328d00401ffd866aee8dc30800a491818338ef0fd24be468c170028c772fc565", "name": "宝可梦 Pokopia", "nominees": [
           { "appid": 1478500, "name": "大步走" },
           { "appid": 2215200, "name": "乐高蝙蝠侠：黑暗骑士之遗" },
-          { "appid": "任天堂独占", "name": "Nintendo Switch 运动 度假胜地" },
-          { "appid": "任天堂独占", "name": "耀西与不可思议的图鉴" }
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000125145/775dec52f2d7ce4ddb33e2d72febfb1570a72ebaf1da2c80bc742e3c03ad322e", "name": "Nintendo Switch 运动 度假胜地" },
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000119859/d2b11f86775f1c75383f6ac30aa63ca8b2ee2f70f5d977aed0216b7b299f1ce2", "name": "耀西与不可思议的图鉴" }
         ]},
-        { "awards": "simstrategy", "appid": "任天堂独占", "name": "宝可梦 Pokopia", "nominees": [
+        { "awards": "simstrategy", "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000107421/328d00401ffd866aee8dc30800a491818338ef0fd24be468c170028c772fc565", "name": "宝可梦 Pokopia", "nominees": [
           { "appid": 686060, "name": "喵喵的结合" },
           { "appid": 3219030, "name": "动物园之星2" },
           { "appid": 2868840, "name": "杀戮尖塔2" },
@@ -1649,7 +1649,7 @@
         { "awards": "sportsracing", "appid": 4078430, "name": "星球大战：银河竞速", "nominees": [
           { "appid": 4080220, "name": "EA Sports FC 27" },
           { "appid": 2483190, "name": "极限竞速：地平线6" },
-          { "appid": "任天堂独占", "name": "Nintendo Switch 运动 度假胜地" },
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000125145/775dec52f2d7ce4ddb33e2d72febfb1570a72ebaf1da2c80bc742e3c03ad322e", "name": "Nintendo Switch 运动 度假胜地" },
           { "appid": 2814990, "name": "Screamer" }
         ]},
         { "awards": "multiplayer", "appid": 1478500, "name": "大步走", "nominees": [
@@ -1657,31 +1657,31 @@
           { "appid": 3010850, "name": "战争机器：事变日" },
           { "appid": 3065800, "name": "失落星船：马拉松" },
           { "appid": 4704690, "name": "超级变色龙" },
-          { "appid": "任天堂独占", "name": "轨道双子星" }
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000098973/a0cc8aa3b4bbca75e430d6ecfb55b35690e6bd331b0f835f97842def01561764", "name": "轨道双子星" }
         ]},
-        { "awards": "adaptation", "appid": "影视改编", "name": "生化危机 爆发夜", "nominees": [
-          { "appid": "影视改编", "name": "赛博朋克：边缘行者2" },
-          { "appid": "影视改编", "name": "辐射 第二季" },
-          { "appid": "影视改编", "name": "真人快打2" },
-          { "appid": "影视改编", "name": "超级马力欧银河大电影" }
+        { "awards": "adaptation", "appid": "影视改编", "url": "https://x0.ifengimg.com/ucms/2026_38/0146FBA358971F88F1C36A4933909004DAF1CF0D_size4578_w1920_h2400.png", "name": "生化危机 爆发夜", "nominees": [
+          { "appid": "影视改编", "url": "https://image.tmdb.org/t/p/original/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg", "name": "赛博朋克：边缘行者2" },
+          { "appid": "影视改编", "url": "https://www.glitched.online/wp-content/uploads/2025/08/Fallout-Season-2-Amazon-Poster-New-Vegas-Announcement-Gamescom.jpg", "name": "辐射 第二季" },
+          { "appid": "影视改编", "url": "https://i.pinimg.com/originals/3a/f5/fc/3af5fc83e9b4342f48ce4394fcc89a87.jpg", "name": "真人快打2" },
+          { "appid": "影视改编", "url": "https://mario.wiki.gallery/images/e/e4/TSMGM_Final_Poster_Credits.jpg", "name": "超级马力欧银河大电影" }
         ]},
-        { "awards": "playervoice", "appid": "Steam 未收录", "name": "侠盗猎车手6", "nominees": [
+        { "awards": "playervoice", "appid": "Steam 未收录", "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", "name": "侠盗猎车手6", "nominees": [
           { "appid": 3357650, "name": "识质存在" },
           { "appid": 3764200, "name": "生化危机：安魂曲" },
-          { "appid": "任天堂独占", "name": "塞尔达传说 时之笛 重制版" },
+          { "appid": "任天堂独占", "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940", "name": "塞尔达传说 时之笛 重制版" },
           { "appid": 3513350, "name": "鸣潮" }
         ]},
-        { "awards": "anticipated", "appid": "Steam 未收录", "name": "巫师4", "nominees": [
+        { "awards": "anticipated", "appid": 5660540, "name": "巫师4", "nominees": [
           { "appid": 2769570, "name": "神鬼寓言" },
           { "appid": 4354570, "name": "最终幻想7：启示" },
-          { "appid": "PlayStation 独占", "name": "战神：劳菲" },
+          { "appid": "PlayStation 独占", "url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1800/e1e187126032636435888915f17e26c3645661746a38362d.png", "name": "战神：劳菲" },
           { "appid": 4824610, "name": "生化危机：维罗妮卡" }
         ]},
         { "awards": "usercreation", "appid": "玩家创作", "name": "A Dream of Silence: Revamped", "nominees": [
-          { "appid": "玩家创作", "name": "Create Aeronautics" },
-          { "appid": "玩家创作", "name": "NoPixel V" },
-          { "appid": "玩家创作", "name": "Star Wars Droid Tycoon" },
-          { "appid": "玩家创作", "name": "TTK Testing" }
+          { "appid": "玩家创作", "url": "https://cdn.modrinth.com/data/oWaK0Q19/images/b0f37794880f9da33cb27db1f8782ef40a6611df.png", "name": "Create Aeronautics" },
+          { "appid": "玩家创作", "url": "https://www.nopixel.net/api/media/file/GTARP_NoPixel_Keyart_16x9-1200x630.webp", "name": "NoPixel V" },
+          { "appid": "玩家创作", "url": "https://cdn-0001.qstv.on.epicgames.com/EPFiilYyyIbKXcJoyB/image/landscape_comp.jpeg", "name": "Star Wars Droid Tycoon" },
+          { "appid": "玩家创作", "url": "https://tr.rbxcdn.com/180DAY-6e213abc1142367aa537d7c0e9107fed/512/512/Image/Png/noFilter", "name": "TTK Testing" }
         ]}
       ]
     }
